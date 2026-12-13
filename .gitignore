@@ -1,0 +1,21 @@
+
+# Database backups
+*.sql
+*.sql.zip
+backup/
+backups/
+
+# Environment and local configuration
+.env
+.env.*
+config.local.php
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
